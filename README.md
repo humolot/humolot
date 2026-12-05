@@ -1,7 +1,7 @@
 ### <div align="center">Humolot Since 👨‍💻 working 2005 🚀</div>  
   
 
-- 🔭 PHP, JAVA, C#, SCALA, C++, NODE.JS  
+- 🔭 PHP, JAVA, C#, SCALA, GO, RUST, C++, NODE.JS  
   
 
 - 🌱 Kubernetes  
